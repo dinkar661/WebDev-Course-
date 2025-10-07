@@ -1,0 +1,28 @@
+      h1{
+            color: aqua;
+            
+        }
+     .container{
+        color: red;
+        background-color: pink;
+    } 
+    /* .wrapper{
+        background-color: green;
+   }   */
+   #hello{
+    background-color: blue;
+   }
+   /* p{
+    color: white;
+    background-color: black;
+   } */
+   .message{
+         color: white;
+         background-color: black;
+   }
+   ul li:nth-child(3){
+        background-color: brown;
+   }
+   ul li:hover{
+    background-color: purple;
+   }

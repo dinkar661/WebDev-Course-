@@ -1,0 +1,115 @@
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+     background-image: url(bg.jpg);
+     background-size: cover;
+}
+.loginPage{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 70%;
+    background-color: #aeaeae7d;
+    border-radius: 30px;
+    backdrop-filter: blur(1px);
+    gap: 20px;
+}
+.logindetails{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.password{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 22px;
+}
+h1{ 
+    font-size: 80px;
+}
+input[type="text"],input[type="password"]{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+}
+input[type="checkbox"]{
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+button{
+     padding: 15px 40px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    background: linear-gradient(90deg,rgba(255, 255, 0, 0.184),rgba(255, 192, 203, 0.616));
+    cursor: pointer;
+}
+p{
+    text-decoration: underline;
+    cursor: pointer;
+}
+/* mobile devices */
+@media screen and (min-width : 320px) and (max-width : 480px){
+    .container {
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    background-position: center;
+  }
+
+  .loginPage {
+    width: 85%;
+    height: 60%;
+    gap: 20px;
+  }
+
+  h1 {
+    font-size: 60px;
+  }
+
+ .logindetails {
+    width: 80%;
+    gap: 18px;
+  }
+
+  input[type="text"], input[type="password"] {
+    padding: 13px;
+    font-size: 16px;
+  }
+
+  .password {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+  }
+}
+/* Tablets and ipads */
+@media screen and (min-width : 481px) and (max-width : 768px){
+    
+}
+/* small screens */
+@media screen and (min-width : 769px) and (max-width : 1024px){
+    
+}
+/* large screens */
+@media screen and (min-width : 1025px) and (max-width : 1200px){
+    
+}

@@ -1,0 +1,33 @@
+h1{
+    color: yellow;
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    font-style: italic;    
+    text-align: center;
+    text-decoration: underline wavy pink;
+    text-transform: lowercase;
+    text-shadow: 4px 4px 10px red;
+}
+.dummytext{
+    color: red;
+    background-color: green;
+}
+.name:hover{
+    background-color: blueviolet;
+    text-shadow: none;
+    text-transform: uppercase;
+    text-decoration: underline white;
+}
+.dummytext:hover{
+    background-color: aqua;
+    color: antiquewhite;
+    text-transform: capitalize;
+}
+.wrapper{
+    background-color: orange;
+    border: 1px solid green;
+    /* border-radius: 30px; */
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+}

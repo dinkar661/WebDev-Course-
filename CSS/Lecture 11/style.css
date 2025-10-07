@@ -1,0 +1,26 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+.box{
+    background-color: yellow;
+    border: 1px solid black;
+}
+#box2{
+    background-color: green;
+    /* position: relative; */
+    /* position: absolute; */
+    /* position: fixed; */
+    cursor: pointer;
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    /* z-index: -1; */
+}
+.wrapper{
+    height: 200px;
+   /* z-index: -3; */
+   border: 1px solid red;
+   /* position: relative;  */
+}

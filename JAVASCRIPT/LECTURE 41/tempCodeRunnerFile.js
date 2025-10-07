@@ -1,0 +1,1 @@
+ reject("promise rejected")

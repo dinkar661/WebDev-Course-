@@ -1,0 +1,34 @@
+/* #maindiv{
+    background-color: #66b455;
+}
+.childdiv{
+    margin: 30px;
+    width: 200px;
+    height: 200px;
+    background-color: #e39898;
+} */
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box1,.box2{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+    background-color: grey;
+    width: 600px;
+    height: 500px;
+}
+.items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: peru;
+}
